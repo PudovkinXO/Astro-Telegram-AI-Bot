@@ -1,6 +1,6 @@
 from aiogram import Bot, Dispatcher
-from config import bot_token
-from handlers import start, chat, callbacks
+from app.config import bot_token
+from handlers import start, chat
 
 def create_bot():
     bot = Bot(token=bot_token)
@@ -8,6 +8,5 @@ def create_bot():
 
     dp.include_router(start.router)
     dp.include_router(chat.router)
-    dp.include_router(callbacks.router)
 
-    dp.run_polling(bot)
+    return bot, dp

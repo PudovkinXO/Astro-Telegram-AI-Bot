@@ -1,0 +1,18 @@
+2026-01-11 17:34:21,576 - tg_bot - ERROR - Error processing message from user 5359901446: Cannot connect to host api.deepseek.ai:443 ssl:default [getaddrinfo failed]
+2026-01-11 17:34:46,394 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 17:34:46,410 - tg_bot - ERROR - Error processing message from user 5359901446: Cannot connect to host api.deepseek.ai:443 ssl:default [getaddrinfo failed]
+2026-01-11 17:38:24,580 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 17:38:24,599 - tg_bot - ERROR - Error processing message from user 5359901446: Cannot connect to host api.deepseek.ai:443 ssl:default [getaddrinfo failed]
+2026-01-11 17:53:50,300 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 17:53:50,340 - tg_bot - ERROR - Error processing message from user 5359901446: Cannot connect to host api.deepseek.ai:443 ssl:default [getaddrinfo failed]
+2026-01-11 17:54:52,785 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 17:54:53,323 - tg_bot - ERROR - Error processing message from user 5359901446: Error from DeepSeek API: 404
+2026-01-11 18:04:05,861 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 18:04:06,263 - tg_bot - ERROR - Error processing message from user 5359901446: Error from DeepSeek API: 404
+2026-01-11 18:04:12,069 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 18:04:12,583 - tg_bot - ERROR - Error processing message from user 5359901446: Error from DeepSeek API: 404
+2026-01-11 18:31:12,128 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-11 18:31:12,987 - tg_bot - ERROR - Error processing message from user 5359901446: Error from DeepSeek API: 402
+2026-01-13 20:05:46,107 - tg_bot - INFO - User 5359901446 sent a message: привет
+2026-01-13 20:05:46,428 - tg_bot - ERROR - Error processing message from user 5359901446: Error from OpenRouter API: 400
+2026-01-13 20:12:02,783 - tg_bot - INFO - User 5359901446 sent a message: привет
