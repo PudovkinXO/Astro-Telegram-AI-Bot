@@ -1,22 +1,32 @@
 import time
-from typing import Dict, Optional
+from collections import deque
+from typing import Dict, List
 
 class UserContext:
-    def __init__(self, ttl: int = 600):
+    def __init__(self, ttl: int = 900, max_messages: int =  4):
+
         self.ttl = ttl
-        self.storage: Dict[int, tuple[str, float]] = {}
+        self.max_messages = max_messages
+        self.storage: Dict[int, tuple[deque, float]] = {}
 
-    def set(self, user_id: int, text: str):
-        self.storage[user_id] = (text, time.time())
+    def add(self, user_id: int, role: str, content: str):
 
-    def get(self, user_id: int) -> Optional[str]:
+        if user_id not in self.storage:
+            self.storage[user_id] = (deque(maxlen=self.max_messages), time.time())
+
+        messages, _ = self.storage[user_id]
+        messages.append({'role': role, 'content': content})
+        self.storage[user_id] = (messages, time.time())
+
+    def get(self, user_id: int) -> List[dict]:
+
         data = self.storage.get(user_id)
         if not data:
-            return None
+            return []
         
-        text, timestamp = data
+        messages, timestamp = data
         if time.time() - timestamp > self.ttl:
             del self.storage[user_id]
             return None
-        
-        return text
+
+        return list(messages)
